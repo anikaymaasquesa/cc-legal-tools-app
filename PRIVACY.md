@@ -8,7 +8,7 @@ This Privacy Policy describes how the cc-legal-tools-app project is operated b
 
 We may process information that you voluntarily provide, such as your GitHub username, issue or pull request content, comments, and direct correspondence sent to **Claudio4111342609@gmail.com**.
 
-GitHub and related hosting providers may automatically process technical information such as IP addresses, browser or device information, log files, security events, and usage information according to their own privacy policies.
+GitHub may process account and activity data to provide repository hosting according to its own privacy policy. We do not intentionally collect or retain separate personal information unless you choose to publish it in a contribution or send it to us.
 
 ## How we use information
 
@@ -24,7 +24,7 @@ This repository itself does not intend to set additional analytics or tracking c
 
 ## Retention and security
 
-We retain information only as reasonably necessary for the purposes described here and subject to GitHub or other hosting-provider retention practices. We use reasonable administrative and technical safeguards, but no internet service can guarantee absolute security.
+We retain information only as reasonably necessary for the purposes described here and subject to GitHub or other hosting-provider retention practices. We restrict repository access, use least-privilege permissions where available, and do not request passwords, payment details, or other sensitive data through issues or pull requests. No internet service can guarantee absolute security.
 
 ## Your choices and rights
 
